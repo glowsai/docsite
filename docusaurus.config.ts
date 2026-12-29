@@ -182,7 +182,9 @@ const config: Config = {
           }
           const oldPath = existingPath
             .replace(/-/g, ' ')           // Convert hyphens back to spaces
-            .replace(/\/(\w)/g, (match, char) => '/' + char.toUpperCase()); // Capitalize first letter
+            // Capitalize the page name only: parent segments such as /docs must
+            // stay lowercase, because Vercel serves paths case-sensitively
+            .replace(/\/(\w)(?=[^/]*\/?$)/, (match, char) => '/' + char.toUpperCase());
 
           if (oldPath !== existingPath) {
             return [oldPath]; // Redirect old path to the current path

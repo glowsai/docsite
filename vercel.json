@@ -16,12 +16,12 @@
             "permanent": false
         },
         {
-            "source": "/zh-TW/docs/Get started",
+            "source": "/zh-TW/docs/Get%20started",
             "destination": "/zh-TW/docs/get-started",
             "permanent": true
         },
         {
-            "source": "/zh-TW/docs/Get started/",
+            "source": "/zh-TW/docs/Get%20started/",
             "destination": "/zh-TW/docs/get-started",
             "permanent": true
         },
@@ -46,17 +46,17 @@
             "permanent": true
         },
         {
-            "source": "/zh-TW/docs/Create New",
+            "source": "/zh-TW/docs/Create%20New",
             "destination": "/zh-TW/docs/create-new",
             "permanent": true
         },
         {
-            "source": "/zh-TW/docs/Mesh Clustering",
+            "source": "/zh-TW/docs/Mesh%20Clustering",
             "destination": "/zh-TW/docs/mesh-clustering",
             "permanent": true
         },
         {
-            "source": "/zh-TW/docs/User Profile",
+            "source": "/zh-TW/docs/User%20Profile",
             "destination": "/zh-TW/docs/user-profile",
             "permanent": true
         },
@@ -71,32 +71,32 @@
             "permanent": true
         },
         {
-            "source": "/docs/Create New",
+            "source": "/docs/Create%20New",
             "destination": "/docs/create-new",
             "permanent": true
         },
         {
-            "source": "/docs/Create New/",
+            "source": "/docs/Create%20New/",
             "destination": "/docs/create-new",
             "permanent": true
         },
         {
-            "source": "/docs/Auto Deploy",
+            "source": "/docs/Auto%20Deploy",
             "destination": "/docs/auto-deploy",
             "permanent": true
         },
         {
-            "source": "/docs/Auto Deploy/",
+            "source": "/docs/Auto%20Deploy/",
             "destination": "/docs/auto-deploy",
             "permanent": true
         },
         {
-            "source": "/docs/Auto Scaling",
+            "source": "/docs/Auto%20Scaling",
             "destination": "/docs/auto-scaling",
             "permanent": true
         },
         {
-            "source": "/docs/Auto Scaling/",
+            "source": "/docs/Auto%20Scaling/",
             "destination": "/docs/auto-scaling",
             "permanent": true
         },
