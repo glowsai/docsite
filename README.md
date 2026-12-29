@@ -3,7 +3,7 @@
 ## Environment
 
 - **Node.js 26 (LTS)**. `.nvmrc` selects it locally (`fnm use` / `nvm use`), and `engines.node` in `package.json` selects it on Vercel, overriding the version in the Vercel project settings.
-- `package-lock.json` is not committed, so every install resolves the newest versions allowed by `package.json`.
+- **Use npm, and commit `package-lock.json`** whenever dependencies change. It pins the exact versions that local installs and Vercel use. Run `npm ci` for a clean install that matches it.
 - `overrides` in `package.json` forces patched versions of transitive dependencies that Docusaurus still pins to vulnerable ones. When upgrading Docusaurus, try removing them and run `npm audit` again.
 
 > **Important**: The `css-select` / `domutils` overrides are incompatible with `cheerio`, which only the blog plugin's RSS feed uses. The blog is disabled here (`blog: false`); revisit these overrides before enabling it.

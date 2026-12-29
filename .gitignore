@@ -26,8 +26,7 @@ pnpm-debug.log*
 # log 檔案
 *.log
 
-# 產生的 lock 檔
-package-lock.json
+# 其他套件管理工具的 lock 檔（本專案使用 npm，package-lock.json 需納入版控）
 pnpm-lock.yaml
 yarn.lock
 
