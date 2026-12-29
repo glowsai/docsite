@@ -1,5 +1,15 @@
 # Doc Site
 
+## Environment
+
+- **Node.js 26 (LTS)**. `.nvmrc` selects it locally (`fnm use` / `nvm use`), and `engines.node` in `package.json` selects it on Vercel, overriding the version in the Vercel project settings.
+- `package-lock.json` is not committed, so every install resolves the newest versions allowed by `package.json`.
+- `overrides` in `package.json` forces patched versions of transitive dependencies that Docusaurus still pins to vulnerable ones. When upgrading Docusaurus, try removing them and run `npm audit` again.
+
+> **Important**: The `css-select` / `domutils` overrides are incompatible with `cheerio`, which only the blog plugin's RSS feed uses. The blog is disabled here (`blog: false`); revisit these overrides before enabling it.
+
+-----
+
 ## Creating New Sections
 
 1. **Documentation File Rules**: Place English version files in the `/docs/docs` folder and images in `/docs-images`.
